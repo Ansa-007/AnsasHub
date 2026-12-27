@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/AnsasHub/",
+  base: "https://ansa-007.github.io/ansashub/",
   plugins: [react(), tailwindcss(), viteSingleFile()],
   resolve: {
     alias: {
