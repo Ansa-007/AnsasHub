@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/* Design tokens — Emerald · Cream Beige · Pure White                 */
+/* ------------------------------------------------------------------ */
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+
+  --color-cream-50: #fdfbf5;
+  --color-cream-100: #faf5ea;
+  --color-cream-200: #f3ead5;
+  --color-cream-300: #eadbbb;
+  --color-cream-400: #ddc498;
+  --color-cream-500: #cda974;
+
+  --color-pine-50: #ecf4ef;
+  --color-pine-100: #d5e7dd;
+  --color-pine-200: #add0c0;
+  --color-pine-300: #7fb29d;
+  --color-pine-400: #4f9179;
+  --color-pine-500: #2d755d;
+  --color-pine-600: #185e49;
+  --color-pine-700: #104c3b;
+  --color-pine-800: #0c3b2e;
+  --color-pine-900: #082a21;
+  --color-pine-950: #041b15;
+
+  --color-ink: #22302a;
+  --color-ink-soft: #4b5a53;
+  --color-ink-faint: #76837c;
+
+  --shadow-soft: 0 12px 44px -20px rgb(8 42 33 / 0.22);
+  --shadow-card: 0 24px 58px -26px rgb(8 42 33 / 0.3);
+  --shadow-lift: 0 38px 90px -34px rgb(4 27 21 / 0.5);
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.75rem;
+  }
+
+  body {
+    @apply bg-cream-100 font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    background: #104c3b;
+    color: #faf5ea;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2d755d;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f3ead5;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #0c3b2e;
+    border-radius: 999px;
+    border: 3px solid #f3ead5;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #185e49;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Scroll reveal                                                       */
+/* ------------------------------------------------------------------ */
+.reveal {
+  opacity: 0;
+  transition:
+    opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal--up {
+  transform: translateY(32px);
+}
+.reveal--left {
+  transform: translateX(-40px);
+}
+.reveal--right {
+  transform: translateX(40px);
+}
+.reveal--zoom {
+  transform: scale(0.955);
+}
+.reveal--fade {
+  transform: none;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Navigation underline                                                */
+/* ------------------------------------------------------------------ */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  height: 2px;
+  width: 100%;
+  border-radius: 2px;
+  background: #185e49;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* ------------------------------------------------------------------ */
+/* Decorative helpers                                                  */
+/* ------------------------------------------------------------------ */
+.bg-dots-pine {
+  background-image: radial-gradient(rgb(12 59 46 / 0.16) 1.1px, transparent 1.3px);
+  background-size: 22px 22px;
+}
+.bg-dots-cream {
+  background-image: radial-gradient(rgb(250 245 234 / 0.15) 1.1px, transparent 1.3px);
+  background-size: 22px 22px;
+}
+
+.text-stroke-cream {
+  -webkit-text-stroke: 1.5px rgb(250 245 234 / 0.2);
+  color: transparent;
+}
+.text-stroke-pine {
+  -webkit-text-stroke: 1.5px rgb(12 59 46 / 0.16);
+  color: transparent;
+}
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+  background-size: 180px 180px;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ------------------------------------------------------------------ */
+/* Tool brand icons — monochrome by default, brand colour on hover     */
+/* ------------------------------------------------------------------ */
+.tool-tile .tool-icon {
+  color: var(--tool-muted, #104c3b);
+  transition:
+    color 0.3s ease,
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tool-tile:hover .tool-icon {
+  color: var(--tool-color, #185e49);
+  transform: translateY(-3px) scale(1.1);
+}
+
+/* ------------------------------------------------------------------ */
+/* Motion utilities                                                    */
+/* ------------------------------------------------------------------ */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+@keyframes rotate360 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes marqueeX {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.anim-float {
+  animation: floatY 7s ease-in-out infinite;
+}
+.anim-float-slow {
+  animation: floatY 11s ease-in-out infinite;
+}
+.anim-spin-slower {
+  animation: rotate360 28s linear infinite;
+}
+.anim-marquee {
+  animation: marqueeX 32s linear infinite;
+}
+.marquee-hover-pause:hover .anim-marquee {
+  animation-play-state: paused;
+}
+
+/* ------------------------------------------------------------------ */
+/* Reduced motion                                                      */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .anim-float,
+  .anim-float-slow,
+  .anim-spin-slower,
+  .anim-marquee {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
