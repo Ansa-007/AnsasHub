@@ -1,5 +1,6 @@
 import { Code2, Palette, Sparkles } from "lucide-react";
-import profileImage from "../assets/khansa-younas.jpg";
+import profileImageWebp from "../assets/khansa-younas.webp";
+import profileImageJpg from "../assets/khansa-younas.jpg";
 
 /**
  * Hero portrait area. The illustration is an elegant stand-in portrait;
@@ -16,13 +17,18 @@ export function ProfilePortrait() {
 
       {/* Arch-shaped portrait */}
       <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2.25rem] bg-pine-100 shadow-lift ring-1 ring-pine-950/10">
-        <img
-          src={profileImage}
-          alt="Editorial illustration of Khansa Younas in an emerald blazer against a cream and emerald arch"
-          className="h-full w-full object-cover object-[50%_16%] transition-transform duration-[1800ms] ease-out hover:scale-[1.045]"
-          loading="eager"
-          fetchPriority="high"
-        />
+        <picture>
+          <source srcSet={profileImageWebp} type="image/webp" />
+          <img
+            src={profileImageJpg}
+            alt="Editorial portrait of Khansa Younas — Web Developer, UI/UX Designer, and Co-founder of SKA Community from Gujranwala, Punjab, Pakistan"
+            width={800}
+            height={800}
+            className="h-full w-full object-cover object-[50%_16%] transition-transform duration-[1800ms] ease-out hover:scale-[1.045]"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </picture>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-gradient-to-t from-pine-950/20 via-transparent to-transparent"

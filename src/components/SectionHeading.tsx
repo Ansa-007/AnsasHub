@@ -7,6 +7,7 @@ type SectionHeadingProps = {
   eyebrow: string;
   title: ReactNode;
   description?: ReactNode;
+  headingId?: string;
   tone?: "light" | "dark";
   align?: "left" | "center";
   className?: string;
@@ -18,6 +19,7 @@ export function SectionHeading({
   eyebrow,
   title,
   description,
+  headingId,
   tone = "light",
   align = "left",
   className,
@@ -54,6 +56,7 @@ export function SectionHeading({
       </p>
 
       <h2
+        id={headingId}
         className={cn(
           "mt-5 font-serif text-[2.5rem] leading-[1.06] font-semibold tracking-[-0.01em] sm:text-5xl lg:text-[3.5rem]",
           isDark ? "text-cream-50" : "text-pine-950",

@@ -1,0 +1,41 @@
+# Khansa Younas — Portfolio
+
+> Khansa Younas is a Web Developer, UI/UX Designer, Cybersecurity Enthusiast, and Co-founder & Founder of SKA Community, based in Gujranwala, Punjab, Pakistan. She builds modern frontend storefronts, human-centered digital experiences, and security-minded web applications.
+
+## Identity & Location
+- **Name**: Khansa Younas
+- **Roles**: Web Developer, Web Engineer, UI/UX Designer, Cybersecurity Enthusiast
+- **Leadership**: Founder & Co-founder of SKA Community (since Sep 2026)
+- **Location**: Gujranwala, Punjab, Pakistan
+- **Education**: Associate Degree in Web Design and Development, Virtual University of Pakistan
+- **Website**: https://khansayounas.vercel.app/
+
+## Core Expertise
+- **Web Development**: HTML5, CSS3, JavaScript ES6+, React.js, TypeScript, Responsive Web Design, Backend Concepts, DBMS, RDBMS, Authentication Concepts, Cloudinary, DevOps Fundamentals
+- **UI/UX Design**: Wireframing, Prototyping, User Research, User Personas, UI/UX Design, Figma, FigJam, Whimsical
+- **Cybersecurity**: Linux, Ubuntu, VirtualBox, Python, Networking Fundamentals, Cybersecurity Fundamentals, Operating System Security, Basic Security Practices
+- **Tools & Deployment**: Git, GitHub, npm, VS Code, Render, Neon, Vercel, GitHub Pages, Gemini, Cloudinary
+
+## Featured Projects
+- **Door2Door** (Featured · Coming Soon): A new digital experience currently in craft.
+- **CyberSpaceAlert** (Live): Phishing awareness training web module built with HTML5, CSS3, and Vanilla JavaScript. Live: https://cyberspacealert.vercel.app
+- **CyberSheild** (Live): Mobile-first interactive phishing and social engineering training module with GSAP animations and quizzes. Live: https://cyber-sheild-01.vercel.app/
+
+## Experience
+- **Co-Founder**, SKA Community (Sep 2026) — Leadership & Community
+- **Frontend Development Internship**, Intrendom (Dec 2026)
+- **Cyber Security Internship**, Internlytic Technologies (Dec 2026)
+- **Python Programming Internship**, Hex Software's (Nov 2025)
+- **Cyber Security Internship**, CodeAlpha (Oct 2025 – Nov 2025)
+- **Frontend Development Internship**, Apexcify Technologies (Sep 2025 – Oct 2025)
+- **UI/UX Designing Internship**, Developers Hub Corporation (July 2025 – Aug 2025)
+
+## Frequently Asked Questions
+- **Who is Khansa Younas?**
+  Khansa Younas is a Web Developer, UI/UX Designer, and Cybersecurity Enthusiast from Gujranwala, Punjab, Pakistan, and the Co-founder / Founder of SKA Community.
+- **Where is Khansa Younas based?**
+  Khansa Younas is based in Gujranwala, Punjab, Pakistan, and collaborates with teams remotely and locally.
+- **What services and skills does Khansa Younas offer?**
+  Frontend and full-stack-oriented web development (React, TypeScript, JavaScript), UI/UX design (Figma, wireframing, prototyping, user research), and cybersecurity fundamentals.
+- **How can I contact Khansa Younas?**
+  Email aliflam401204@gmail.com, GitHub (https://github.com/Ansa-007/), or LinkedIn (https://www.linkedin.com/in/khansaayounas/).

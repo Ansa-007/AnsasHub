@@ -15,19 +15,18 @@ export function About() {
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
           {/* Left — heading + pull quote */}
           <div className="lg:col-span-5">
-            <div id="about-heading">
-              <SectionHeading
-                index="01"
-                eyebrow="About Me"
-                title={
-                  <>
-                    Building with{" "}
-                    <em className="italic text-pine-700">purpose</em>, design with{" "}
-                    <em className="italic text-pine-700">warmth</em>.
-                  </>
-                }
-              />
-            </div>
+            <SectionHeading
+              headingId="about-heading"
+              index="01"
+              eyebrow="About Me"
+              title={
+                <>
+                  Building with{" "}
+                  <em className="italic text-pine-700">purpose</em>, design with{" "}
+                  <em className="italic text-pine-700">warmth</em>.
+                </>
+              }
+            />
 
             <Reveal delay={180}>
               <figure className="relative mt-10 overflow-hidden rounded-[1.75rem] border border-pine-900/10 bg-white/70 p-8 shadow-card backdrop-blur-sm md:p-9">
@@ -59,11 +58,7 @@ export function About() {
                 {profile.aboutParagraphs.map((paragraph, index) => (
                   <p
                     key={index}
-                    className={
-                      index === 0
-                        ? "text-[1.06rem] leading-[1.95] text-ink-soft md:text-[1.12rem] md:leading-[2]"
-                        : "text-[1.06rem] leading-[1.95] text-ink-soft md:text-[1.12rem] md:leading-[2]"
-                    }
+                    className="text-[1.06rem] leading-[1.95] text-ink-soft md:text-[1.12rem] md:leading-[2]"
                   >
                     {index === 0 ? (
                       <span className="float-left mr-3 font-serif text-[4.2rem] leading-[0.78] font-bold text-pine-700">

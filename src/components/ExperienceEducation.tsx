@@ -26,18 +26,17 @@ export function ExperienceEducation() {
       </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div id="experience-heading">
-          <SectionHeading
-            index="05"
-            eyebrow="Academic & Professional Journey"
-            title={
-              <>
-                Education &amp; <em className="italic text-pine-700">Experience</em>
-              </>
-            }
-            description="An academic foundation in web design and development paired with community leadership and hands-on internships across frontend engineering, UI/UX design, cybersecurity and Python."
-          />
-        </div>
+        <SectionHeading
+          headingId="experience-heading"
+          index="05"
+          eyebrow="Academic & Professional Journey"
+          title={
+            <>
+              Education &amp; <em className="italic text-pine-700">Experience</em>
+            </>
+          }
+          description="An academic foundation in web design and development paired with community leadership and hands-on internships across frontend engineering, UI/UX design, cybersecurity and Python."
+        />
 
         <div className="mt-14 grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
           {/* ---------- Left column: Education + Practice Summary ---------- */}

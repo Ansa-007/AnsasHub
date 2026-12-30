@@ -39,8 +39,8 @@ export function Footer() {
               </a>
 
               <p className="mt-6 max-w-sm text-[14.5px] leading-[1.9] text-cream-200/65">
-                Web Engineer, UI/UX Designer and Cybersecurity Enthusiast — building refined, human-centered digital
-                experiences with care and precision.
+                Khansa Younas — Web Developer, UI/UX Designer, Cybersecurity Enthusiast &amp; Co-founder of SKA Community
+                in Gujranwala, Punjab, Pakistan.
               </p>
 
               <ul className="mt-7 flex items-center gap-3" aria-label="Social links">
@@ -48,7 +48,7 @@ export function Footer() {
                   <a
                     href={contact.githubUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer me"
                     aria-label="GitHub profile"
                     className="flex h-11 w-11 items-center justify-center rounded-full border border-cream-100/15 bg-white/[0.05] text-cream-100 transition-all duration-300 hover:-translate-y-1 hover:border-cream-100 hover:bg-cream-100 hover:text-pine-900"
                   >
@@ -59,7 +59,7 @@ export function Footer() {
                   <a
                     href={contact.linkedinUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer me"
                     aria-label="LinkedIn profile"
                     className="flex h-11 w-11 items-center justify-center rounded-full border border-cream-100/15 bg-white/[0.05] text-cream-100 transition-all duration-300 hover:-translate-y-1 hover:border-cream-100 hover:bg-cream-100 hover:text-pine-900"
                   >
@@ -102,39 +102,41 @@ export function Footer() {
             {/* Connect */}
             <div className="md:col-span-4">
               <h3 className="text-[11px] font-extrabold uppercase tracking-[0.32em] text-cream-100">Connect</h3>
-              <ul className="mt-6 space-y-4 text-[14.5px]">
-                <li>
-                  <a
-                    href={contact.emailHref}
-                    className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
-                  >
-                    <Mail size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
-                    <span className="break-all">{contact.email}</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={contact.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
-                  >
-                    <FaGithub size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
-                    <span className="break-all">{contact.githubDisplay}</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={contact.linkedinUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
-                  >
-                    <FaLinkedin size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
-                    <span className="break-all">{contact.linkedinDisplay}</span>
-                  </a>
-                </li>
-              </ul>
+              <address className="not-italic">
+                <ul className="mt-6 space-y-4 text-[14.5px]">
+                  <li>
+                    <a
+                      href={contact.emailHref}
+                      className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
+                    >
+                      <Mail size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
+                      <span className="break-all">{contact.email}</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={contact.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer me"
+                      className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
+                    >
+                      <FaGithub size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
+                      <span className="break-all">{contact.githubDisplay}</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={contact.linkedinUrl}
+                      target="_blank"
+                      rel="noopener noreferrer me"
+                      className="group flex items-start gap-3 font-semibold text-cream-200/65 transition-colors hover:text-cream-50"
+                    >
+                      <FaLinkedin size={17} aria-hidden="true" className="mt-0.5 shrink-0 text-pine-300" />
+                      <span className="break-all">{contact.linkedinDisplay}</span>
+                    </a>
+                  </li>
+                </ul>
+              </address>
 
               <button
                 type="button"

@@ -28,7 +28,7 @@ export function SocialLinks({ tone = "light", size = "lg", className }: SocialLi
               aria-label={social.label}
               title={social.label}
               {...(isExternal
-                ? { target: "_blank", rel: "noopener noreferrer" }
+                ? { target: "_blank", rel: "noopener noreferrer me" }
                 : {})}
               className={cn(
                 "flex items-center justify-center rounded-full border transition-all duration-300 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine-500 focus-visible:ring-offset-2",

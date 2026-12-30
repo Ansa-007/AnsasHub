@@ -115,19 +115,18 @@ export function Skills() {
       </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div id="skills-heading">
-          <SectionHeading
-            index="02"
-            eyebrow="Capabilities"
-            title={
-              <>
-                Skills across three{" "}
-                <em className="italic text-pine-700">crafts</em>
-              </>
-            }
-            description="A balanced toolkit spanning web engineering, cybersecurity and UI/UX design — organised by discipline rather than inflated percentages."
-          />
-        </div>
+        <SectionHeading
+          headingId="skills-heading"
+          index="02"
+          eyebrow="Capabilities"
+          title={
+            <>
+              Skills across three{" "}
+              <em className="italic text-pine-700">crafts</em>
+            </>
+          }
+          description="A balanced toolkit spanning web engineering, cybersecurity and UI/UX design — organised by discipline rather than inflated percentages."
+        />
 
         <div className="mt-14 grid items-stretch gap-6 lg:grid-cols-3 lg:gap-7">
           {skillCategories.map((category, index) => (

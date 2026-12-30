@@ -99,7 +99,9 @@ export function Hero() {
             <div className="mt-11 flex flex-wrap items-center gap-5">
               <SocialLinks />
               <span aria-hidden="true" className="hidden h-8 w-px bg-pine-900/15 sm:block" />
-              <p className="text-sm font-semibold text-ink-faint">GitHub · LinkedIn · Email</p>
+              <p className="text-sm font-semibold text-ink-faint">
+                {profile.location} · {profile.communityRole}
+              </p>
             </div>
           </Reveal>
         </div>

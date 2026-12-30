@@ -382,19 +382,18 @@ export function Projects() {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div id="projects-heading">
-          <SectionHeading
-            index="04"
-            eyebrow="Selected Work"
-            tone="dark"
-            title={
-              <>
-                Featured <em className="italic text-pine-300">Projects</em>
-              </>
-            }
-            description="A curated selection of work in progress and shipped experiences. Door2Door opens the collection — with more case studies on the way."
-          />
-        </div>
+        <SectionHeading
+          headingId="projects-heading"
+          index="04"
+          eyebrow="Selected Work"
+          tone="dark"
+          title={
+            <>
+              Featured <em className="italic text-pine-300">Projects</em>
+            </>
+          }
+          description="A curated selection of work in progress and shipped experiences. Door2Door opens the collection — with more case studies on the way."
+        />
 
         <div className="mt-14 space-y-10">
           {projects.map((project, index) => (

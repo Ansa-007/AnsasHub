@@ -58,19 +58,18 @@ export function Contact() {
         <div className="grid items-start gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           {/* Left — heading + direct channels */}
           <div>
-            <div id="contact-heading">
-              <SectionHeading
-                index="06"
-                eyebrow="Contact"
-                title={
-                  <>
-                    Let&apos;s create something{" "}
-                    <em className="italic text-pine-700">meaningful</em> together
-                  </>
-                }
-                description="Have a project in mind, a role to discuss, or an idea worth building? I would love to hear from you — reach out through any channel below."
-              />
-            </div>
+            <SectionHeading
+              headingId="contact-heading"
+              index="07"
+              eyebrow="Contact"
+              title={
+                <>
+                  Let&apos;s create something{" "}
+                  <em className="italic text-pine-700">meaningful</em> together
+                </>
+              }
+              description="Have a project in mind, a role to discuss, or an idea worth building? I would love to hear from you — reach out through any channel below."
+            />
 
             <div className="mt-10 space-y-4">
               {/* Email row with copy action */}

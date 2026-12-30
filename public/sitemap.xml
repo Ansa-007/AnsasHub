@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://khansayounas.vercel.app/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://khansayounas.vercel.app/og-image.webp</image:loc>
+      <image:title>Khansa Younas — Web Developer, UI/UX Designer &amp; Cybersecurity</image:title>
+      <image:caption>Portfolio of Khansa Younas, Co-founder of SKA Community from Gujranwala, Punjab, Pakistan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://khansayounas.vercel.app/og-image.png</image:loc>
+      <image:title>Khansa Younas — Social Preview Card</image:title>
+      <image:caption>Portfolio of Khansa Younas, Web Developer and UI/UX Designer</image:caption>
+    </image:image>
+  </url>
+</urlset>

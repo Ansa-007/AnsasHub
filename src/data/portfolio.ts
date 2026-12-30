@@ -44,11 +44,13 @@ export const profile = {
   firstName: "Khansa",
   lastName: "Younas",
   initials: "KY",
-  roles: ["Web Engineer", "UI/UX Designer", "Cybersecurity Enthusiast"] as string[],
+  location: "Gujranwala, Punjab, Pakistan",
+  communityRole: "Co-founder & Founder of SKA Community",
+  roles: ["Web Developer · Web Engineer", "UI/UX Designer", "Cybersecurity Enthusiast"] as string[],
   heroIntro:
-    "I build modern frontend storefronts and thoughtful, backend-oriented solutions — pairing engineering precision with intuitive design and a security-minded approach.",
+    "I build modern frontend storefronts and thoughtful, backend-oriented solutions — pairing web development precision with intuitive UI/UX design and a cyber security-minded approach from Gujranwala, Punjab, Pakistan.",
   aboutParagraphs: [
-    "I am passionate about building modern frontend storefronts and developing backend-oriented solutions with an interest in DevOps. I enjoy creating websites that solve real-world user problems and designing intuitive, visually appealing user experiences.",
+    "I am Khansa Younas, a Web Developer, UI/UX Designer, and Cyber Security enthusiast based in Gujranwala, Punjab, Pakistan, and the Co-founder and Founder of SKA Community. I am passionate about building modern frontend storefronts and developing backend-oriented solutions with an interest in DevOps. I enjoy creating websites that solve real-world user problems and designing intuitive, visually appealing user experiences.",
     "Currently, I am working on a luxury women's fashion brand that combines Pakistani aesthetics with contemporary international fashion trends.",
   ] as string[],
   currentFocus:
@@ -373,7 +375,7 @@ export type ExperienceItem = {
 export const experiences: ExperienceItem[] = [
   {
     id: "ska-community-cofounder",
-    role: "Co-Founder",
+    role: "Co-Founder & Founder",
     organization: "SKA Community",
     period: "Sep 2026",
     domain: "Leadership & Community",
@@ -433,5 +435,47 @@ export const experiences: ExperienceItem[] = [
     domain: "Python Programming",
     kind: "internship",
     icon: Terminal,
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/* AEO / VEO — Frequently Asked Questions                              */
+/* ------------------------------------------------------------------ */
+export type FaqItem = {
+  id: string;
+  question: string;
+  answer: string;
+};
+
+export const faqs: FaqItem[] = [
+  {
+    id: "who-is-khansa-younas",
+    question: "Who is Khansa Younas?",
+    answer:
+      "Khansa Younas is a Web Developer, Web Engineer, UI/UX Designer, and Cyber Security enthusiast from Gujranwala, Punjab, Pakistan. She is the Co-founder and Founder of SKA Community and holds an Associate Degree in Web Design and Development from the Virtual University of Pakistan.",
+  },
+  {
+    id: "where-is-khansa-located",
+    question: "Where is Khansa Younas based?",
+    answer:
+      "Khansa Younas is based in Gujranwala, Punjab, Pakistan, and works with teams and clients both locally across Pakistan and remotely worldwide.",
+  },
+  {
+    id: "ska-community-role",
+    question: "What is Khansa Younas's role at SKA Community?",
+    answer:
+      "Khansa Younas is the Co-founder and Founder of SKA Community, helping lead community initiatives around web development, UI/UX design, and technology collaboration.",
+  },
+  {
+    id: "services-and-skills",
+    question: "What web development, UI/UX design, and cybersecurity skills does Khansa Younas specialize in?",
+    answer:
+      "Khansa Younas specializes in React.js, TypeScript, JavaScript ES6+, HTML5, CSS3, responsive frontend storefronts, Figma wireframing and prototyping, user research, Linux, Ubuntu, Python, and interactive cybersecurity awareness training.",
+  },
+  {
+    id: "how-to-contact",
+    question: "How can I contact or collaborate with Khansa Younas?",
+    answer:
+      "You can reach Khansa Younas directly by email at aliflam401204@gmail.com, explore code on GitHub (github.com/Ansa-007), or connect on LinkedIn (linkedin.com/in/khansaayounas).",
   },
 ];

@@ -11,18 +11,17 @@ export function Tools() {
       </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-        <div id="tools-heading">
-          <SectionHeading
-            index="03"
-            eyebrow="Toolbox"
-            title={
-              <>
-                Tools &amp; <em className="italic text-pine-700">Technologies</em>
-              </>
-            }
-            description="The instruments I reach for to design, build, deploy and secure — from the first wireframe to production hosting."
-          />
-        </div>
+        <SectionHeading
+          headingId="tools-heading"
+          index="03"
+          eyebrow="Toolbox"
+          title={
+            <>
+              Tools &amp; <em className="italic text-pine-700">Technologies</em>
+            </>
+          }
+          description="The instruments I reach for to design, build, deploy and secure — from the first wireframe to production hosting."
+        />
 
         <Reveal delay={140}>
           <ul

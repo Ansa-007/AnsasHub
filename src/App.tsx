@@ -6,6 +6,7 @@ import { Skills } from "./components/Skills";
 import { Tools } from "./components/Tools";
 import { Projects } from "./components/Projects";
 import { ExperienceEducation } from "./components/ExperienceEducation";
+import { Faq } from "./components/Faq";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
@@ -33,6 +34,7 @@ export default function App() {
         <Tools />
         <Projects />
         <ExperienceEducation />
+        <Faq />
         <Contact />
       </main>
 
